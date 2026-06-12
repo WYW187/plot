@@ -1,0 +1,6 @@
+afm_app/
+├── app.py                  ← Streamlit UI
+├── afm_utils.py             ← 读 .spm
+├── plot_afm.py              ← AFM 绘图
+├── afm_profile.py           ← Line profile
+├── afm_grain.py             ← 颗粒分析

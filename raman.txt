@@ -1,0 +1,15 @@
+plot/
+├── app.py
+├── config.py
+├── io_utils.py
+├── axis_control.py
+├── save_figure.py
+└── plot_raman_stack.py
+ col1, col2 = st.columns(2)
+    with col1:
+        save_figure_ui(fig, default_name="raman_stack")
+    with col2:
+        if st.button("🔄 Reset legends (default)"):
+            if "legend_params" in st.session_state:
+                del st.session_state.legend_params
+            st.experimental_rerun()
